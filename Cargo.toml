@@ -1,0 +1,11 @@
+[package]
+name = "rdsv_sandbox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+# Dependências serão adicionadas conforme necessário:
+# Integração Podman via CLI/API (container runtime rootless)
+# Manipulação direta de cgroups v2 via /sys/fs/cgroup
+# nftables + tc via syscalls para limites de rede
